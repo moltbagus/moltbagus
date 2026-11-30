@@ -1,10 +1,10 @@
 {
   "schema": "aidevops.total-contributions/v1",
   "user": "moltbagus",
-  "updated": "2026-11-29",
-  "through": "2026-11-28",
+  "updated": "2026-11-30",
+  "through": "2026-11-29",
   "metric": "GitHub contributionCalendar.totalContributions",
-  "total": 8418,
+  "total": 8504,
   "months": [
     {
       "month": "2026-01",
@@ -58,8 +58,8 @@
     },
     {
       "month": "2026-11",
-      "total": 1763,
-      "cumulative": 8418
+      "total": 1849,
+      "cumulative": 8504
     }
   ]
 }
