@@ -27,7 +27,7 @@
 | Interactive sessions | 2 | 2 | 5 | 13 |
 | Worker sessions | 0 | 0 | 0 | 0 |
 
-_Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. *365-day estimate uses observed calendar coverage._
+_Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. Latest sample measured: terminal input only; no desktop session on this host. *365-day estimate uses observed calendar coverage._
 
 _Periods are completed local calendar days ending at midnight; today is excluded._
 
@@ -39,13 +39,11 @@ _AI session 365-day totals cover 29 days of local assistant session history (not
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| deepseek-v4.1-flash | 76 | 295K | 13K | 4.9M | 0 | 94.4% | 6 | 0.2h |
-| big-pickle | 12 | 103K | 2K | 352K | 0 | 77.3% | 2 | 0.0h |
+| deepseek-v4.1-flash | 74 | 235K | 13K | 4.9M | 0 | 95.5% | 4 | 0.2h |
 | glm-5.4 | 9 | 104K | 3K | 678K | 0 | 86.7% | 1 | 0.1h |
-| claude-opus-5-5 | 2 | 0 | 0 | 0 | 0 | 0.0% | 2 | 0.0h |
-| **Total** | **99** | **503K** | **19K** | **5.9M** | **0** | **92.2%** | **11** | **0.4h** |
+| **Total** | **83** | **339K** | **17K** | **5.6M** | **0** | **94.3%** | **5** | **0.3h** |
 
-_6.4M total tokens processed. 92.2% cache hit rate._
+_5.9M total tokens processed. 94.3% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -85,7 +83,7 @@ _6.5M total tokens processed. 91.9% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-15 03:25 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-15 14:07 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
