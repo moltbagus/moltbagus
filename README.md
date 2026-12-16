@@ -39,11 +39,11 @@ _AI session 365-day totals cover 29 days of local assistant session history (not
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| deepseek-v4.1-flash | 74 | 235K | 13K | 4.9M | 0 | 95.5% | 4 | 0.2h |
+| deepseek-v4.1-flash | 50 | 163K | 8K | 3.5M | 0 | 95.6% | 3 | 0.2h |
 | glm-5.4 | 9 | 104K | 3K | 678K | 0 | 86.7% | 1 | 0.1h |
-| **Total** | **83** | **339K** | **17K** | **5.6M** | **0** | **94.3%** | **5** | **0.3h** |
+| **Total** | **59** | **267K** | **12K** | **4.2M** | **0** | **94.1%** | **4** | **0.3h** |
 
-_5.9M total tokens processed. 94.3% cache hit rate._
+_4.5M total tokens processed. 94.1% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -83,7 +83,7 @@ _6.5M total tokens processed. 91.9% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-16 14:02 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-16 15:03 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
