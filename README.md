@@ -24,7 +24,7 @@
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
 | Worker/headless AI generation | 0.0h | 0.0h | 0.0h | 0.0h |
 | Additive observed work | 0.5h | 0.6h | 0.6h | 0.9h |
-| Interactive sessions | 7 | 9 | 9 | 20 |
+| Interactive sessions | 15 | 17 | 17 | 28 |
 | Worker sessions | 0 | 0 | 0 | 0 |
 
 _Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. Latest sample measured: terminal input only; no desktop session on this host. *365-day estimate uses observed calendar coverage._
@@ -39,28 +39,30 @@ _AI session 365-day totals cover 31 days of local assistant session history (not
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| deepseek-v4.1-flash | 50 | 163K | 8K | 3.5M | 0 | 95.6% | 3 | 0.2h |
+| subq-savant-1.4-free | 152 | 890K | 50K | 16.0M | 0 | 94.7% | 5 | 1.7h |
+| big-pickle | 21 | 163K | 1K | 943K | 0 | 85.2% | 3 | 0.1h |
 | glm-5.4 | 9 | 104K | 3K | 678K | 0 | 86.7% | 1 | 0.1h |
-| **Total** | **59** | **267K** | **12K** | **4.2M** | **0** | **94.1%** | **4** | **0.3h** |
+| **Total** | **182** | **1.1M** | **56K** | **17.6M** | **0** | **93.8%** | **9** | **1.9h** |
 
-_4.5M total tokens processed. 94.1% cache hit rate._
+_18.8M total tokens processed. 93.8% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| subq-savant-1.4-free | 154 | 893K | 52K | 16.2M | 0 | 94.8% | 5 | 1.7h |
 | deepseek-v4-pro | 105 | 825K | 43K | 10.1M | 0 | 92.5% | 4 | 1.1h |
 | deepseek-v4.1-flash | 77 | 321K | 13K | 4.9M | 0 | 93.9% | 7 | 0.2h |
-| big-pickle | 12 | 103K | 2K | 352K | 0 | 77.3% | 2 | 0.0h |
+| big-pickle | 35 | 267K | 4K | 1.2M | 0 | 82.9% | 5 | — |
 | glm-5.4 | 9 | 104K | 3K | 678K | 0 | 86.7% | 1 | 0.1h |
 | claude-opus-5-5 | 2 | 0 | 0 | 0 | 0 | 0.0% | 2 | 0.0h |
 | anthropic/claude-opus-4.6 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | — |
 | anthropic/claude-sonnet-4.5 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | claude-sonnet-4-6 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
 | claude-sonnet-5 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **209** | **1.3M** | **63K** | **16.1M** | **0** | **92.2%** | **20** | **—** |
+| **Total** | **386** | **2.4M** | **117K** | **33.2M** | **0** | **93.2%** | **28** | **—** |
 
-_17.5M total tokens processed. 92.2% cache hit rate._
+_35.8M total tokens processed. 93.2% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -87,7 +89,7 @@ _17.5M total tokens processed. 92.2% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-16 19:10 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-17 04:28 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
