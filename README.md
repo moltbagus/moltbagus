@@ -18,7 +18,7 @@
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Input activity (Linux) | 2.1h | 9.2h | 13.2h | ~171h* |
+| Input activity (Linux) | 2.2h | 11.4h | 15.2h | ~187h* |
 | Interactive human attention | 0.0h | 0.0h | 0.0h | 0.0h |
 | Interactive AI generation | 0.0h | 4.6h | 4.6h | 4.8h |
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
@@ -89,7 +89,7 @@ _51.3M total tokens processed. 93.1% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-20 05:04 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-20 16:13 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
