@@ -18,13 +18,13 @@
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Input activity (Linux) | 0.8h | 9.6h | 16.3h | ~191h* |
+| Input activity (Linux) | 2.6h | 10.2h | 18.7h | ~208h* |
 | Interactive human attention | 0.0h | 0.0h | 0.0h | 0.0h |
-| Interactive AI generation | 0.0h | 4.0h | 4.6h | 4.8h |
+| Interactive AI generation | 0.0h | 0.0h | 4.6h | 4.8h |
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
 | Worker/headless AI generation | 0.0h | 0.0h | 0.0h | 0.0h |
-| Additive observed work | 0.0h | 4.0h | 4.6h | 4.8h |
-| Interactive sessions | 0 | 13 | 20 | 31 |
+| Additive observed work | 0.0h | 0.0h | 4.6h | 4.8h |
+| Interactive sessions | 0 | 0 | 20 | 31 |
 | Worker sessions | 0 | 0 | 0 | 0 |
 
 _Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. Latest sample measured: terminal input only; no desktop session on this host. *365-day estimate uses observed calendar coverage._
@@ -89,7 +89,7 @@ _51.3M total tokens processed. 93.1% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-24 00:17 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-24 16:06 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
