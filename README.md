@@ -27,7 +27,7 @@
 | Interactive sessions | 0 | 0 | 20 | 31 |
 | Worker sessions | 2 | 2 | 2 | 2 |
 
-_Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. Latest sample measured: terminal input only; no desktop session on this host. *365-day estimate uses observed calendar coverage._
+_Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. *365-day estimate uses observed calendar coverage._
 
 _Periods are completed local calendar days ending at midnight; today is excluded._
 
@@ -88,7 +88,7 @@ _46.9M total tokens processed. 93.3% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-30 19:02 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-30 20:03 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
