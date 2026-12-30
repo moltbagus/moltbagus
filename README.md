@@ -18,14 +18,14 @@
 
 | Metric | Yesterday | Prior 7 Days | Prior 28 Days | Prior 365 Days |
 | --- | ---: | ---: | ---: | ---: |
-| Input activity (Linux) | 3.3h | 21.6h | 36h | ~320h* |
+| Input activity (Linux) | 1h | 21.8h | 36.3h | ~321h* |
 | Interactive human attention | 0.0h | 0.0h | 0.0h | 0.0h |
 | Interactive AI generation | 0.0h | 0.0h | 4.6h | 4.8h |
 | Worker-classified human attention | 0.0h | 0.0h | 0.0h | 0.0h |
 | Worker/headless AI generation | 0.0h | 0.0h | 0.0h | 0.0h |
-| Additive observed work | 0.0h | 0.0h | 4.6h | 4.8h |
+| Additive observed work | 0.0h | 0.0h | 4.6h | 4.9h |
 | Interactive sessions | 0 | 0 | 20 | 31 |
-| Worker sessions | 1 | 1 | 1 | 1 |
+| Worker sessions | 2 | 2 | 2 | 2 |
 
 _Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. Latest sample measured: terminal input only; no desktop session on this host. *365-day estimate uses observed calendar coverage._
 
@@ -33,19 +33,20 @@ _Periods are completed local calendar days ending at midnight; today is excluded
 
 _Human attention is unioned wall-clock time, so overlapping sessions are not double-counted. AI generation is additive machine work across sessions; it is not wall-clock concurrency._
 
-_AI session 365-day totals cover 44 days of local assistant session history (not extrapolated)._
+_AI session 365-day totals cover 45 days of local assistant session history (not extrapolated)._
 
 ## AI Model Usage (last 30 days)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | subq-savant-1.4-free | 280 | 2.0M | 92K | 30.4M | 0 | 93.8% | 8 | 3.1h |
+| hy4 | 35 | 401K | 9K | 6.4M | 0 | 94.1% | 1 | 0.1h |
 | big-pickle | 21 | 163K | 1K | 943K | 0 | 85.2% | 3 | 0.1h |
-| hy4 | 13 | 184K | 2K | 2.1M | 0 | 92.0% | 1 | 0.0h |
 | glm-5.4 | 9 | 104K | 3K | 678K | 0 | 86.7% | 1 | 0.1h |
-| **Total** | **323** | **2.4M** | **99K** | **34.1M** | **0** | **93.2%** | **13** | **3.3h** |
+| z-ai/glm-5.3:free | 1 | 27K | 3 | 384 | 0 | 1.4% | 1 | 0.0h |
+| **Total** | **346** | **2.7M** | **106K** | **38.4M** | **0** | **93.4%** | **14** | **3.4h** |
 
-_36.7M total tokens processed. 93.2% cache hit rate._
+_41.2M total tokens processed. 93.4% cache hit rate._
 
 ## AI Model Usage (all time)
 
@@ -53,13 +54,14 @@ _36.7M total tokens processed. 93.2% cache hit rate._
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | subq-savant-1.4-free | 280 | 2.0M | 92K | 30.4M | 0 | 93.8% | 8 | 3.1h |
 | deepseek-v4.1-flash | 76 | 295K | 13K | 4.9M | 0 | 94.4% | 6 | 0.2h |
+| hy4 | 35 | 401K | 9K | 6.4M | 0 | 94.1% | 1 | 0.1h |
 | big-pickle | 33 | 267K | 4K | 1.2M | 0 | 82.9% | 5 | 0.1h |
-| hy4 | 13 | 184K | 2K | 2.1M | 0 | 92.0% | 1 | 0.0h |
 | glm-5.4 | 9 | 104K | 3K | 678K | 0 | 86.7% | 1 | 0.1h |
 | claude-opus-5-5 | 2 | 0 | 0 | 0 | 0 | 0.0% | 2 | 0.0h |
-| **Total** | **413** | **2.8M** | **115K** | **39.4M** | **0** | **93.2%** | **23** | **3.6h** |
+| z-ai/glm-5.3:free | 1 | 27K | 3 | 384 | 0 | 1.4% | 1 | 0.0h |
+| **Total** | **436** | **3.1M** | **123K** | **43.7M** | **0** | **93.3%** | **24** | **3.7h** |
 
-_42.4M total tokens processed. 93.2% cache hit rate._
+_46.9M total tokens processed. 93.3% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -86,7 +88,7 @@ _42.4M total tokens processed. 93.2% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-30 15:23 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-30 19:02 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
