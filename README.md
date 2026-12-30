@@ -25,7 +25,7 @@
 | Worker/headless AI generation | 0.0h | 0.0h | 0.0h | 0.0h |
 | Additive observed work | 0.0h | 0.0h | 4.6h | 4.8h |
 | Interactive sessions | 0 | 0 | 20 | 31 |
-| Worker sessions | 0 | 0 | 0 | 0 |
+| Worker sessions | 1 | 1 | 1 | 1 |
 
 _Input activity from linux-input-activity:idle-cutoff-300s; collection status: ok. Latest sample measured: terminal input only; no desktop session on this host. *365-day estimate uses observed calendar coverage._
 
@@ -33,7 +33,7 @@ _Periods are completed local calendar days ending at midnight; today is excluded
 
 _Human attention is unioned wall-clock time, so overlapping sessions are not double-counted. AI generation is additive machine work across sessions; it is not wall-clock concurrency._
 
-_AI session 365-day totals cover 32 days of local assistant session history (not extrapolated)._
+_AI session 365-day totals cover 44 days of local assistant session history (not extrapolated)._
 
 ## AI Model Usage (last 30 days)
 
@@ -41,28 +41,25 @@ _AI session 365-day totals cover 32 days of local assistant session history (not
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | subq-savant-1.4-free | 280 | 2.0M | 92K | 30.4M | 0 | 93.8% | 8 | 3.1h |
 | big-pickle | 21 | 163K | 1K | 943K | 0 | 85.2% | 3 | 0.1h |
+| hy4 | 13 | 184K | 2K | 2.1M | 0 | 92.0% | 1 | 0.0h |
 | glm-5.4 | 9 | 104K | 3K | 678K | 0 | 86.7% | 1 | 0.1h |
-| **Total** | **310** | **2.2M** | **97K** | **32.0M** | **0** | **93.3%** | **12** | **3.3h** |
+| **Total** | **323** | **2.4M** | **99K** | **34.1M** | **0** | **93.2%** | **13** | **3.3h** |
 
-_34.4M total tokens processed. 93.3% cache hit rate._
+_36.7M total tokens processed. 93.2% cache hit rate._
 
 ## AI Model Usage (all time)
 
 | Model | Requests | Input | Output | Cache read | Cache write | Cache Hit-Rate % | Session Count | Session Hours |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| subq-savant-1.4-free | 283 | 2.0M | 93K | 30.6M | 0 | 93.8% | 8 | — |
-| deepseek-v4-pro | 105 | 825K | 43K | 10.1M | 0 | 92.5% | 4 | 1.1h |
-| deepseek-v4.1-flash | 77 | 321K | 13K | 4.9M | 0 | 93.9% | 7 | 0.2h |
-| big-pickle | 35 | 267K | 4K | 1.2M | 0 | 82.9% | 5 | — |
+| subq-savant-1.4-free | 280 | 2.0M | 92K | 30.4M | 0 | 93.8% | 8 | 3.1h |
+| deepseek-v4.1-flash | 76 | 295K | 13K | 4.9M | 0 | 94.4% | 6 | 0.2h |
+| big-pickle | 33 | 267K | 4K | 1.2M | 0 | 82.9% | 5 | 0.1h |
+| hy4 | 13 | 184K | 2K | 2.1M | 0 | 92.0% | 1 | 0.0h |
 | glm-5.4 | 9 | 104K | 3K | 678K | 0 | 86.7% | 1 | 0.1h |
 | claude-opus-5-5 | 2 | 0 | 0 | 0 | 0 | 0.0% | 2 | 0.0h |
-| anthropic/claude-opus-4.6 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | — |
-| anthropic/claude-sonnet-4.5 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| claude-sonnet-4-6 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| claude-sonnet-5 | 1 | 0 | 0 | 0 | 0 | 0.0% | 1 | 0.0h |
-| **Total** | **515** | **3.5M** | **158K** | **47.6M** | **0** | **93.1%** | **31** | **—** |
+| **Total** | **413** | **2.8M** | **115K** | **39.4M** | **0** | **93.2%** | **23** | **3.6h** |
 
-_51.3M total tokens processed. 93.1% cache hit rate._
+_42.4M total tokens processed. 93.2% cache hit rate._
 <!-- STATS-END -->
 
 <!-- PROJECTS-START -->
@@ -89,7 +86,7 @@ _51.3M total tokens processed. 93.1% cache hit rate._
 ---
 
 <!-- UPDATED-START -->
-_Stats auto-updated 2026-12-30 00:05 UTC by [aidevops](https://aidevops.sh) pulse._
+_Stats auto-updated 2026-12-30 15:23 UTC by [aidevops](https://aidevops.sh) pulse._
 <!-- UPDATED-END -->
 
 <!-- TOTAL-CONTRIBUTIONS-START -->
